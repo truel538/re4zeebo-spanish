@@ -6,6 +6,9 @@ Este proyecto, desarrollado por **Truel538**, tiene como objetivo traducir al es
 
 La traducción busca hacer que esta versión del clásico Resident Evil 4 sea más accesible para la comunidad hispanohablante.
 
+<img width="962" height="752" alt="image" src="https://github.com/user-attachments/assets/94c99d61-873e-4722-ab62-a9c088e8d97a" />
+
+
 ## 🎮 ¿Cómo instalar y jugar?
 
 Para jugar a esta versión traducida, necesitás descargar el emulador **Zeebx**, que permite ejecutar juegos de Zeebo en PC.
