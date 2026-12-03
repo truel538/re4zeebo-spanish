@@ -31,14 +31,14 @@ Buscá la sección **Releases**, descargá la versión correspondiente a tu sist
 ### Paso 3. Instalar el juego
 
 1. Abrí la carpeta donde instalaste Zeebx.
-2. Buscá la carpeta destinada a los juegos (`games`).
-3. Copiá el contenido de la traducción descargada o colocá el ZIP, según el formato que reconozca el emulador.
+2. Buscá la carpeta destinada a los juegos (`games`) (o en el emulador podes elegir una personalizada).
+3. Copiá el archivo (`RE4 Zeebo en Español por Truel538.zip`) en la carpeta.
 4. ¡Listo! Ya podés abrir Zeebx y ejecutar Resident Evil 4.
 
 ## ❤️ Créditos
 
 **Traducción y proyecto:** Truel538
-**Mi canal de YT:** (https://www.youtube.com/@truel538)
+**Mi canal de YT:** [Truel538](https://www.youtube.com/@truel538)
 **Emulador:** [Zeebx – Zeebo Emulator](https://github.com/ZeebxTeam/zeebx-emu)
 
 Gracias a todas las personas que apoyan este proyecto y contribuyen a preservar los juegos de Zeebo.
